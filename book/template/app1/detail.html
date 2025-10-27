@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<table>
+    <h1>BOOK DETAILS</h1>
+
+    <ul>
+        <li>Author : <strong>{{book.author}}</strong></strong></l1>
+        <li>Title  : <strong>{{book.title}}</strong></li>
+        <li>Page   :<strong>{{book.page}}</strong></li>
+        <li>Price  : <strong>{{book.price}}</strong></li>
+
+        <a href="/insert/{{book.id}}">Update</a>
+        <a href="/delete/{{book.id}}">Delete</a>
+    </ul>
+    
+</table>
+</body>
+</html>
